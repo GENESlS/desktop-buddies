@@ -20,18 +20,6 @@ A nostalgic 2000s-style **Windows desktop pet** starring your two uploaded vecto
 - **Cartoon Sound Effects**: Built-in Web Audio API synthesizer (no external MP3/WAV files needed!) with distinct voice pitches for Sprout and Wisp.
 - **Right-Click & System Tray Menu**: Switch avatars, trigger any animation, open mini-games, toggle roaming/chat/sound, or reset position.
 
-## How to Run on Windows
-1. Make sure **Node.js LTS** is installed (<https://nodejs.org/>).
-2. Double-click **`run-windows.bat`** (on first run it installs Electron automatically, then launches your buddy directly on your desktop).
-   - Or run manually in a terminal inside this folder:
-     ```bat
-     npm install
-     npm start
-     ```
-3. To build a standalone Windows **`.exe`** (portable + installer):
-   - Double-click **`build-windows.bat`**, or run `npm run build`.
-   - Find the built executable inside `dist/`.
-
 ## Controls
 - **Left-click**: Poke / Boop (or tag during Boop Rush)
 - **Click & Drag**: Pick up and toss your buddy around the desktop
