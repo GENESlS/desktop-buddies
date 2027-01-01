@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desktop Buddies</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="pet-canvas"></canvas>
+
+  <!-- Floating comic chat bubble anchored near the avatar -->
+  <div id="chat-bubble" class="chat-bubble hidden" data-interactive="true">
+    <div id="chat-text"></div>
+    <div id="chat-cta" class="chat-cta hidden"></div>
+    <div class="chat-tail"></div>
+  </div>
+
+  <!-- Right-click context menu -->
+  <div id="context-menu" class="context-menu hidden" data-interactive="true"></div>
+
+  <!-- Floating mini-game card -->
+  <div id="minigame-host" class="minigame-host hidden" data-interactive="true"></div>
+
+  <script src="anim-engine.js"></script>
+  <script src="sound-engine.js"></script>
+  <script src="dialogue.js"></script>
+  <script src="minigames.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

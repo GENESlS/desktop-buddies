@@ -1,0 +1,30 @@
+{
+  "name": "desktop-buddies",
+  "version": "1.0.0",
+  "description": "A cozy 2000s-style Windows desktop pet featuring Sprout & Wisp with vector skeletal animations, real window-opening reactions, cartoon SFX, chat bubbles, and mini-games.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.desktopbuddies.pet",
+    "productName": "Desktop Buddies",
+    "files": [
+      "main.js",
+      "preload.js",
+      "assets/**/*",
+      "renderer/**/*"
+    ],
+    "win": {
+      "target": [
+        "portable",
+        "nsis"
+      ]
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  }
+}
